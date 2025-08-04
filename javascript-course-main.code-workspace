@@ -1,0 +1,34 @@
+{
+	"folders": [
+		{
+			"path": "../../javascript-course-main"
+		},
+		{
+			"path": "../../ecommerce-resources/ecommerce website/ecommerce website"
+		},
+		{
+			"path": "../../ecommerce-resources/ecommerce_sanity_stripe-main/ecommerce_sanity_stripe-main"
+		},
+		{
+			"path": "../../ecommerce-resources/E-Commerce-Website-main/E-Commerce-Website-main"
+		},
+		{
+			"path": "../../ecommerce-resources/project_e_commerce-main/project_e_commerce-main"
+		},
+		{
+			"path": "../../ecommerce-resources/shopsy-main/shopsy-main"
+		},
+		{
+			"path": "../../ecommerce-resources/obsession_ecommerce-main/obsession_ecommerce-main"
+		},
+		{
+			"path": "../../ecommerce-resources/AddToCartWithReact-main/AddToCartWithReact-main"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "obsession_ecommerce-main"
+	}
+}
